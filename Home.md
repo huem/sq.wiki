@@ -12,6 +12,6 @@ We have two energy sources:
 1. The static Zeeman field: defines the energy levels
 We start with one electron spin in a static magnetic field $\textbf{B}_0 = B_0 \hat{s}_z$. <\br>
 The **Zeeman Hameltonian** is:
-$$$
+$$
 \hat{H}_{e,Z}
-$$$ 
+$$ 
